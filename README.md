@@ -35,5 +35,4 @@ HTML, CSS, PHP (PDO), MySQL
 ## Files
 `index.php` catalog · `cart.php` · `checkout.php` · `login.php` / `register.php` / `logout.php` · `orders.php` · `admin.php` (products) · `admin_orders.php` · `api_products.php` · `api_orders.php` · `config.php` · `database.sql`
 
-## Live Demo
-[Add your deployed link here]
+
